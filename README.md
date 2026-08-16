@@ -95,6 +95,30 @@ auto-continue → `LISTEN EVENT_LOOP(USER_FEEDBACK_RECEIVED)` /
 
 ---
 
+## Research
+
+
+
+A companion paper describing the OSMv6 orchestrator architecture, the Unified Waterfall
+
+Routing paradigm, and the Constrained Reinforcement learning dynamics is in preparation.
+
+The paper skeleton and CI/CD pipeline for arXiv/Zenodo submission live at:
+
+
+
+> **agentic-framework-research/drl-ai-orchestration**
+
+> <https://github.com/agentic-framework-research/drl-ai-orchestration>
+
+
+
+The repository contains the MIT-licensed code reference, a CC-BY-4.0 paper license,
+
+CITATION.cff with ORCID metadata, and GitHub Actions for automated PDF builds and
+
+Zenodo DOI minting on release.
+
 ## Author
 
 Developed by **Jean Machuca** — [GitHub @jeanmachuca](https://github.com/jeanmachuca) ·
