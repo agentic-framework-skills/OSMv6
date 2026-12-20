@@ -34,6 +34,28 @@ queued for human review instead of auto-mutating the graph.
 
 ---
 
+## Architecture diagram
+
+```text
+ user prompt / callback ─▶ ROUTER (waterfall)
+                              │ exact match ──────────────┐
+                              │ rule match ───────────────┤
+                              │ semantic (thresholds) ────┤
+                              │ negation / sentiment gate ┘
+                                                   ▼
+                                          EXECUTOR (tools)
+                                                   │
+                              ┌────────────────────┘
+                              ▼
+                     ASYNC HEALING LOOP
+               callbacks ─▶ state persisted ─▶ re-route / repair
+                                                   │
+                                                   ▼
+                                              response
+```
+
+---
+
 ## Requirements
 
 - An agent that can load a system prompt (or the `skills` CLI).
